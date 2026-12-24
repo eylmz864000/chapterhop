@@ -1,0 +1,12 @@
+{
+  "name": "chapterhop",
+  "description": "ChapterHop: continue a long Claude Code chat in a fresh one.",
+  "owner": { "name": "Efe Yılmaz", "url": "https://github.com/eylmz864000" },
+  "plugins": [
+    {
+      "name": "chapterhop",
+      "source": "./",
+      "description": "One command moves a long Claude Code chat into a fresh one that already knows everything that matters."
+    }
+  ]
+}

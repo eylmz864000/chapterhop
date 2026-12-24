@@ -1,0 +1,11 @@
+{
+  "name": "chapterhop",
+  "displayName": "ChapterHop",
+  "version": "1.0.0",
+  "description": "One command moves a long Claude Code chat into a fresh one that already knows everything that matters.",
+  "author": { "name": "Efe Yılmaz", "url": "https://github.com/eylmz864000" },
+  "homepage": "https://github.com/eylmz864000/chapterhop",
+  "repository": "https://github.com/eylmz864000/chapterhop",
+  "license": "MIT",
+  "keywords": ["handoff", "context", "session", "memory", "productivity"]
+}
